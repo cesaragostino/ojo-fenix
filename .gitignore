@@ -1,0 +1,5 @@
+# Material original, capturas de revisión y configuración de la vista privada
+/docs/
+/vistas/
+/web/.openai/
+.DS_Store
