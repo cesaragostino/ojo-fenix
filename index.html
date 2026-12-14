@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ojo Fénix | Sesiones de armonización energética con Olga</title>
+  <meta name="description" content="Conocé mis sesiones de limpieza energética presencial y a distancia, cuencos tibetanos y gongterapia. Soy Olga y te acompaño en cada etapa del proceso.">
+  <meta name="theme-color" content="#291a14">
+  <meta property="og:title" content="Ojo Fénix · Armonización energética">
+  <meta property="og:description" content="Limpiezas energéticas, cuencos tibetanos y gongterapia con Olga.">
+  <link rel="icon" href="marca.svg">
+  <link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/cormorant-garamond-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="sitio.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M4.1 17.2a9.45 9.45 0 1 1 3.26 3.05L2.6 21.6Z" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+      <path fill="currentColor" d="M8.4 6.9c.4 0 .6 0 .8.5l1.1 2.5c.09.25-.04.45-.2.65l-.83 1c-.15.2-.06.42.1.65a8 8 0 0 0 3.65 3.04c.26.12.43.05.58-.12l1.14-1.4c.21-.25.4-.24.69-.12l2.24 1.07c.35.17.38.27.36.57-.1 1.75-1.18 2.52-2.82 2.61-1.62.09-4.68-1.28-6.5-3.33C7.2 12.8 6.2 11.28 6.2 9.66c0-1.38.93-2.76 1.74-2.76Z"/>
+    </symbol>
+    <symbol id="instagram" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.7" y="2.7" width="18.6" height="18.6" rx="5.3"/><circle cx="12" cy="12" r="4.45"/></g>
+      <circle cx="17.7" cy="6.4" r="1.25" fill="currentColor"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 32 32">
+      <path d="M16 0Q17.6 14.6 31 16Q17.6 17.4 16 32Q14.4 17.4 1 16Q14.4 14.6 16 0" fill="currentColor"/>
+      <path d="m7 7 18 18M7 25 25 7" stroke="currentColor" stroke-width="1.2"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.5q0-2 1.8-1L21 11q1.8 1 0 2L7.8 20.5q-1.8 1-1.8-1Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M7 4v16M17 4v16" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" stroke="currentColor" stroke-width="1.7"/></symbol>
+  </svg>
+  <a class="skip" href="#sesiones">Ir a las sesiones</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#inicio"><img src="marca.svg" width="60" height="54" alt="">Ojo Fénix</a>
+      <nav aria-label="Principal" id="navigation">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#sesiones">Sesiones</a>
+        <a href="#sonido">Baño sonoro</a>
+        <a href="#encuentros">Encuentros</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <a class="button outline" href="https://wa.me/5491130453104?text=Hola%20Olga%2C%20me%20gustar%C3%ADa%20reservar%20una%20sesi%C3%B3n." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Reservar sesión</a>
+      <button class="menu" aria-controls="navigation" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="titular">
+      <img class="cover" src="media/cuenco.webp" fetchpriority="high" alt="" width="1774" height="887">
+      <div class="intro">
+        <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Armonización energética</p>
+        <h1 id="titular">Volvé a <em>tu centro.</em></h1>
+        <p class="description">Te acompaño con limpiezas energéticas, cuencos tibetanos y gongterapia. Sesiones presenciales y a distancia.</p>
+        <div class="actions">
+          <a class="button light" href="#sesiones">Conocer sesiones</a>
+          <button class="watch" data-video><span><svg aria-hidden="true"><use href="#play"/></svg></span>Ver experiencia</button>
+        </div>
+      </div>
+      <button class="sound" aria-pressed="false">
+        <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="sound-label">Escuchar cuencos</span>
+      </button>
+      <audio id="cuencos" src="media/cuencos.mp3" preload="none"></audio>
+    </section>
+    <section class="sessions inner" id="sesiones" aria-labelledby="sesiones-title">
+      <div class="ornament"><svg aria-hidden="true"><use href="#star"/></svg></div>
+      <h2 id="sesiones-title">Mis <em>sesiones</em></h2>
+      <div class="services">
+        <article>
+          <img src="media/encuentro.webp" loading="lazy" class="real" width="1600" height="900" alt="Olga tocando un cuenco junto a la camilla en una sesión individual">
+          <h3>Limpieza presencial</h3>
+          <p>Nos encontramos en mi espacio para trabajar con sahumos, sonido y armonización energética. Después te acompaño durante tres días más.</p>
+          <button class="more" data-service="presencial" aria-label="Ver detalles de la limpieza presencial">Ver detalles</button>
+        </article>
+        <article>
+          <img src="media/distancia.webp" loading="lazy" class="real" width="1200" height="1600" alt="Campana de viento entre los instrumentos de Olga">
+          <h3>Limpieza a distancia</h3>
+          <p>Durante siete días consecutivos trabajo con tu energía desde mi espacio. Mantenemos el contacto para conversar sobre lo que vas sintiendo.</p>
+          <button class="more" data-service="distancia" aria-label="Ver detalles de la limpieza a distancia">Ver detalles</button>
+        </article>
+        <article>
+          <img src="media/presencial.webp" loading="lazy" class="real" width="1200" height="1600" alt="Cuencos tibetanos sobre la manta y gong al fondo de la sala">
+          <h3>Cuencos y gongterapia</h3>
+          <p>Te invito a recostarte, cerrar los ojos y escuchar cómo se entrelazan los tonos de los cuencos tibetanos y la vibración del gong.</p>
+          <button class="more" data-service="sonido" aria-label="Ver detalles de cuencos y gongterapia">Ver detalles</button>
+        </article>
+      </div>
+    </section>
+    <section class="listening" id="sonido" aria-labelledby="listening-title">
+      <div class="inner soundstage">
+        <div class="resonance" aria-hidden="true">
+          <div class="disc"><img src="media/gong.webp" alt="" width="384" height="406" loading="lazy"></div>
+          <svg viewBox="0 0 500 500" fill="none" stroke="currentColor">
+            <circle cx="250" cy="250" r="189"/>
+            <circle cx="250" cy="250" r="202" stroke-dasharray="1 6.05" stroke-width="5"/>
+            <circle cx="250" cy="250" r="218"/>
+            <circle cx="250" cy="250" r="239" stroke-dasharray="1 4"/>
+            <use href="#star" x="229" y="11" width="42" height="42" stroke="none"/>
+            <use href="#star" x="239" y="457" width="22" height="22" stroke="none"/>
+            <use href="#star" x="20" y="238" width="24" height="24" stroke="none"/>
+            <use href="#star" x="456" y="238" width="24" height="24" stroke="none"/>
+          </svg>
+        </div>
+        <div class="listen-copy">
+          <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Una pausa para vos</p>
+          <h2 id="listening-title">El baño <em>sonoro</em></h2>
+          <p>Empiezo con el canto de los cuencos y dejo que el sonido del gong llene la sala. A veces sumo las campanas Koshi o el pulso del tambor. Después, dejo un rato de silencio.</p>
+          <p>Te comparto dos momentos de mis sesiones. Aflojá los hombros, cerrá los ojos y seguí cada sonido hasta que se apague.</p>
+          <div class="recordings">
+            <div class="track" data-audio="cuencos">
+              <button aria-label="Escuchar cuencos tibetanos"><svg aria-hidden="true"><use href="#play"/></svg></button>
+              <span>Cuencos tibetanos</span>
+              <input type="range" aria-label="Posición del audio de cuencos en segundos" min="0" max="21" step="0.1" value="0">
+              <time datetime="PT21S">0:21</time>
+            </div>
+            <div class="track" data-audio="gong">
+              <button aria-label="Escuchar gong"><svg aria-hidden="true"><use href="#play"/></svg></button>
+              <span>Gong</span>
+              <input type="range" aria-label="Posición del audio de gong en segundos" min="0" max="26" step="0.1" value="0">
+              <time datetime="PT26S">0:26</time>
+            </div>
+          </div>
+          <audio id="gong" src="media/gong.mp3" preload="none"></audio>
+          <p class="audio-error" role="status"></p>
+        </div>
+      </div>
+    </section>
+    <section class="gatherings inner" id="encuentros" aria-labelledby="gatherings-title">
+      <div class="events-intro">
+        <div>
+          <h2 id="gatherings-title">Encuentros <em>grupales</em></h2>
+          <p>En un mismo encuentro, cada persona escucha algo distinto. A mí me gusta el momento en que volvemos a abrir los ojos y, si tenemos ganas, compartimos lo que sentimos.</p>
+        </div>
+        <a class="button dark" target="_blank" rel="noopener" href="https://wa.me/5491130453104?text=Hola%20Olga%2C%20%C2%BFme%20cont%C3%A1s%20cu%C3%A1ndo%20y%20d%C3%B3nde%20es%20el%20pr%C3%B3ximo%20encuentro%20grupal%3F"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Consultar próximas fechas</a>
+      </div>
+      <div class="moments">
+        <figure>
+          <img class="real" src="media/naturaleza.webp" loading="lazy" width="1080" height="1440" alt="Olga toca los cuencos sobre una manta en el pasto, junto al grupo">
+          <figcaption>
+            <h3>Cuencos al aire libre</h3>
+            <p>Sobre el pasto, cada persona encuentra un lugar para recostarse. Cuando toco al aire libre, me gusta dejar que los sonidos del entorno se mezclen con los cuencos.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img class="real" src="media/grupo.webp" loading="lazy" width="1080" height="838" alt="Olga de pie junto al gong y el grupo recostado en la sala">
+          <figcaption>
+            <h3>Respiración y sonido</h3>
+            <p>Con Vale propusimos celebrar la amistad en Benavídez. La idea era empezar con movimiento y respiración consciente, escuchar el gong y cerrar con un círculo de palabra.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img class="real" src="media/solidario.webp" loading="lazy" width="1080" height="1046" alt="Encuentro solidario de la Escuela de Gong Terapia a beneficio del santuario Jaulas Vacías">
+          <figcaption>
+            <h3>Gong solidario</h3>
+            <p>Al terminar mi formación, me reuní con mis compañeros de la Escuela de Gong Terapia para dar una sesión a beneficio del santuario de animales Jaulas Vacías.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <figure class="voice">
+        <div class="ornament"><svg aria-hidden="true"><use href="#star"/></svg></div>
+        <blockquote>“¡Qué experiencia! Maravillosa y profunda. Gracias por compartir esta belleza con tanta responsabilidad y sabiduría.”</blockquote>
+        <figcaption>Comentario en <a href="https://www.instagram.com/ojofenix/" target="_blank" rel="noopener">@ojofenix</a> después de un encuentro de gong</figcaption>
+      </figure>
+    </section>
+    <section class="about" id="sobre-mi" aria-labelledby="presentacion">
+      <div class="inner columns">
+        <img class="portrait real" src="media/perfil.webp" alt="Olga con sus cuencos en un encuentro al aire libre" loading="lazy" width="1200" height="1600">
+        <div>
+          <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Sobre mí</p>
+          <h2 id="presentacion">Soy <em>Olga</em></h2>
+          <p>A veces, cuando algo nos pesa, alcanza con que alguien se siente a escucharnos. En Ojo Fénix quiero que encuentres ese espacio para hablar sin apuro y volver a escucharte.</p>
+          <p>Soy egresada de la Escuela de Gong Terapia. En Benavídez, Buenos Aires, doy sesiones individuales y grupales con cuencos tibetanos y gong.</p>
+          <p>Mi fe en Dios y en la Virgen me guía en las limpiezas energéticas. Cuando termina la sesión, sigo en contacto con vos para acompañarte en lo que vaya surgiendo.</p>
+          <a href="https://www.instagram.com/ojofenix/" class="social" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#instagram"/></svg>@ojofenix</a>
+        </div>
+      </div>
+    </section>
+    <section class="faq inner" id="preguntas" aria-labelledby="faq-title">
+      <h2 id="faq-title">Preguntas <em>frecuentes</em></h2>
+      <div>
+        <details>
+          <summary>¿Cómo sé qué sesión elegir?</summary>
+          <p>Si querés vivir el sonido y el sahumo en persona, podemos coordinar una limpieza presencial. Si preferís quedarte en casa, puedo acompañarte a distancia. Para una experiencia centrada en la escucha y la vibración, te recomiendo los cuencos y el gong. Si tenés dudas, escribime y te ayudo a elegir.</p>
+        </details>
+        <details>
+          <summary>¿Puedo hacer un baño sonoro individual o en grupo?</summary>
+          <p>Podés elegir cualquiera de las dos modalidades. En una sesión individual adapto los instrumentos y las pausas a tu ritmo. En los encuentros grupales compartimos la escucha y cada persona vive su experiencia. Escribime para conocer las próximas fechas.</p>
+        </details>
+        <details>
+          <summary>¿Dónde son las sesiones presenciales?</summary>
+          <p>Trabajo en Benavídez, provincia de Buenos Aires. Cuando coordinamos te paso la dirección exacta. Para los encuentros grupales te confirmo el espacio de cada fecha, ya que también organizo actividades al aire libre.</p>
+        </details>
+        <details>
+          <summary>¿Qué necesito para la limpieza a distancia?</summary>
+          <p>Al coordinar la sesión te voy a pedir por privado tu nombre completo, tu fecha de nacimiento y una foto reciente. Para la primera consulta alcanza con que me cuentes qué te gustaría trabajar.</p>
+        </details>
+        <details>
+          <summary>¿Tengo que saber meditar?</summary>
+          <p>No necesitás experiencia previa. Te voy guiando para que puedas acomodarte, respirar y escuchar el sonido a tu ritmo.</p>
+        </details>
+        <details>
+          <summary>¿Cómo es el seguimiento?</summary>
+          <p>Después de la limpieza presencial sigo trabajando desde mi espacio durante tres días. En la limpieza a distancia te acompaño durante los siete días del proceso. En ambos casos podemos hablar de lo que sentís y de las dudas que aparezcan.</p>
+        </details>
+        <details>
+          <summary>¿Cómo reservo y consulto los valores?</summary>
+          <p>Escribime por <a href="https://wa.me/5491130453104" target="_blank" rel="noopener">WhatsApp</a> con la sesión que te interesa. Te paso el valor, los horarios disponibles y, si vamos a encontrarnos en persona, la ubicación de mi espacio.</p>
+        </details>
+      </div>
+    </section>
+    <section class="contact" aria-labelledby="consulta">
+      <img src="marca.svg" alt="" width="75" height="67">
+      <h2 id="consulta">¿Hablamos?</h2>
+      <p>Contame cómo estás y vemos qué sesión puede acompañarte mejor.</p>
+      <a class="button light" href="https://wa.me/5491130453104?text=Hola%20Olga%2C%20quisiera%20consultarte%20por%20las%20sesiones%20de%20Ojo%20F%C3%A9nix." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Escribime por WhatsApp</a>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#inicio">Ojo Fénix</a>
+    <a class="social" target="_blank" rel="noopener" href="https://wa.me/5491130453104"><svg aria-hidden="true"><use href="#whatsapp"/></svg>+54 9 11 3045-3104</a>
+    <a class="social" target="_blank" rel="noopener" href="https://www.instagram.com/ojofenix/"><svg aria-hidden="true"><use href="#instagram"/></svg>@ojofenix</a>
+  </footer>
+  <dialog id="experience" aria-label="Un momento de una sesión con cuencos">
+    <button class="close" aria-label="Cerrar video" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <video controls playsinline preload="none" src="media/sesion.mp4" aria-label="Olga toca los cuencos en una sesión grupal. Solo sonido de cuencos, sin diálogo."></video>
+  </dialog>
+  <dialog id="service" aria-labelledby="name">
+    <button class="close" aria-label="Cerrar detalles" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <img class="real" alt="" width="800" height="360">
+    <div class="copy">
+      <p class="kicker"></p><h2 id="name"></h2>
+      <div id="details"></div>
+      <a class="button dark" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Consultar por WhatsApp</a>
+    </div>
+  </dialog>
+</body>
+</html>
