@@ -8,10 +8,12 @@
   <meta name="theme-color" content="#291a14">
   <meta property="og:title" content="Ojo Fénix · Armonización energética">
   <meta property="og:description" content="Limpiezas energéticas, cuencos tibetanos y gongterapia con Olga.">
-  <link rel="icon" href="marca.svg">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/cormorant-garamond-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="estilos.css?v=2">
   <script defer src="sitio.js"></script>
 </head>
 <body>
@@ -60,10 +62,16 @@
           <button class="watch" data-video><span><svg aria-hidden="true"><use href="#play"/></svg></span>Ver experiencia</button>
         </div>
       </div>
-      <button class="sound" aria-pressed="false">
-        <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <span class="sound-label">Escuchar cuencos</span>
-      </button>
+      <div class="hero-links">
+        <a class="follow" href="https://www.instagram.com/ojofenix/" target="_blank" rel="noopener" aria-label="Seguime en Instagram, @ojofenix">
+          <svg aria-hidden="true"><use href="#instagram"/></svg>
+          <span>Seguime<span class="network"> en Instagram</span></span>
+        </a>
+        <button class="sound" aria-pressed="false">
+          <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="sound-label">Escuchar cuencos</span>
+        </button>
+      </div>
       <audio id="cuencos" src="media/cuencos.mp3" preload="none"></audio>
     </section>
     <section class="sessions inner" id="sesiones" aria-labelledby="sesiones-title">

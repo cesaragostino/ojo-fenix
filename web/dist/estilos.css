@@ -63,7 +63,10 @@ h1 em{display:block;color:#f5d6ae;line-height:.9;letter-spacing:-.05em;margin-to
 .watch span,.close{display:grid;place-items:center;border-radius:50%;width:2.93rem;aspect-ratio:1;border:1px solid #fff9edca;transition:background .3s,color .3s}
 .watch svg{width:1.05rem;height:1.05rem}
 .watch:hover span{background:var(--cream);color:var(--coffee)}
-.sound{position:absolute;bottom:2.4rem;right:var(--side);font-weight:450;font-size:.9rem;min-height:2.75rem;text-shadow:0 1px 6px #1e0f04;gap:.88rem}
+.hero-links{position:absolute;bottom:2.4rem;left:var(--content);right:var(--side);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.hero-links>*{display:inline-flex;align-items:center;font-weight:450;font-size:.9rem;min-height:2.75rem;text-shadow:0 1px 6px #1e0f04;gap:.88rem;transition:color .25s}
+.hero-links>*:hover{color:var(--gold)}
+.follow svg{width:1.55rem;height:1.55rem}
 .waves{display:flex;align-items:center;gap:3px;height:2rem;filter:drop-shadow(0 1px 4px #422111)}
 .waves i{display:block;width:2px;height:6px;border-radius:2px;background:currentColor}
 .waves i:nth-child(2n){height:14px;animation-delay:-.3s}
@@ -177,7 +180,9 @@ video{display:block;height:min(82dvh,49rem,160vw);width:auto;background:var(--co
   .actions .button{min-height:3.18rem;padding:.8rem 1.25rem}
   .watch{gap:.65rem}
   .watch span{width:2.48rem}
-  .sound{left:var(--content);right:auto;bottom:1.8rem;gap:.68rem;font-size:.86rem}
+  .hero-links{right:var(--content);bottom:1.8rem;flex-direction:row-reverse}
+  .hero-links>*{font-size:.86rem;gap:.58rem}
+  .follow svg{width:1.35rem;height:1.35rem}
   .waves{gap:2.5px;transform:scaleY(.85)}
   .inner{width:87%}
   .services{margin-top:2.3rem;gap:3rem}
@@ -192,6 +197,9 @@ video{display:block;height:min(82dvh,49rem,160vw);width:auto;background:var(--co
   summary{padding:1.28rem 0}
   footer{flex-direction:column;gap:1.3rem}
   footer .brand{margin-right:0}
+}
+@media(max-width:419px){
+  .follow .network{display:none}
 }
 @media(max-width:389px){
   .bar{gap:.25rem}
